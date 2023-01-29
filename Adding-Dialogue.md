@@ -1,4 +1,5 @@
-First you need to be aware about how the Dialogue file works:
+## Basics
+First, you need to be aware about how the Dialogue file works:
 * Example:
 ```
 psychic:left bf:right
@@ -26,8 +27,9 @@ psychic:left bf:right
   * Speech bubble type ("normal" or "angry")
   * Text. Warning! Don't use this kind of quote: `’`, use this instead: `'`
 
-________________________________________
 With that in mind, we can now go to the next step, making your song trigger the dialogue.
+
+## Triggering the dialogue
 
 **1.** First off, you need to name your dialogue file as your song name + "Dialogue.txt". If my song is called `focus`, the dialogue file then should be named `focusDialogue.txt`.
 Place the dialogue file in the same folder as your charts and it should be ready to be loaded.
